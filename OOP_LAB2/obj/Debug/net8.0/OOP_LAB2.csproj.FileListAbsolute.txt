@@ -1,0 +1,14 @@
+C:\Users\ADMIN\source\repos\OOP_LAB2\OOP_LAB2\bin\Debug\net8.0\OOP_LAB2.exe
+C:\Users\ADMIN\source\repos\OOP_LAB2\OOP_LAB2\bin\Debug\net8.0\OOP_LAB2.deps.json
+C:\Users\ADMIN\source\repos\OOP_LAB2\OOP_LAB2\bin\Debug\net8.0\OOP_LAB2.runtimeconfig.json
+C:\Users\ADMIN\source\repos\OOP_LAB2\OOP_LAB2\bin\Debug\net8.0\OOP_LAB2.dll
+C:\Users\ADMIN\source\repos\OOP_LAB2\OOP_LAB2\bin\Debug\net8.0\OOP_LAB2.pdb
+C:\Users\ADMIN\source\repos\OOP_LAB2\OOP_LAB2\obj\Debug\net8.0\OOP_LAB2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\source\repos\OOP_LAB2\OOP_LAB2\obj\Debug\net8.0\OOP_LAB2.AssemblyInfoInputs.cache
+C:\Users\ADMIN\source\repos\OOP_LAB2\OOP_LAB2\obj\Debug\net8.0\OOP_LAB2.AssemblyInfo.cs
+C:\Users\ADMIN\source\repos\OOP_LAB2\OOP_LAB2\obj\Debug\net8.0\OOP_LAB2.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\OOP_LAB2\OOP_LAB2\obj\Debug\net8.0\OOP_LAB2.dll
+C:\Users\ADMIN\source\repos\OOP_LAB2\OOP_LAB2\obj\Debug\net8.0\refint\OOP_LAB2.dll
+C:\Users\ADMIN\source\repos\OOP_LAB2\OOP_LAB2\obj\Debug\net8.0\OOP_LAB2.pdb
+C:\Users\ADMIN\source\repos\OOP_LAB2\OOP_LAB2\obj\Debug\net8.0\OOP_LAB2.genruntimeconfig.cache
+C:\Users\ADMIN\source\repos\OOP_LAB2\OOP_LAB2\obj\Debug\net8.0\ref\OOP_LAB2.dll
